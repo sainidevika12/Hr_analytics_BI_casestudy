@@ -1,1 +1,3 @@
 # Hr_analytics_BI_casestudy
+
+https://app.powerbi.com/view?r=eyJrIjoiNjFlZGRhZDMtYmQ0Yi00NjU5LWJkYWItNjdjNjY4ZjY0NDEzIiwidCI6ImYwOWM5MzFjLTkzMDgtNDZkYi04YjBhLTljMWYwZDQ3Mjc0MCJ9
